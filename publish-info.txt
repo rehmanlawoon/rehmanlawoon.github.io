@@ -1,0 +1,2 @@
+This repository is filled by publish.sh. Change the files on your computer and run the script again:
+changes made here on GitHub are replaced the next time.
